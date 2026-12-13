@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile" />
+
+    <item
+        android:id="@+id/nav_films"
+        android:icon="@drawable/ic_films"
+        android:title="Films" />
+
+    <item
+        android:id="@+id/nav_watchlist"
+        android:icon="@drawable/ic_watchlists"
+        android:title="Watchlist" />
+</menu>

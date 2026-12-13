@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C2B3C"
+    android:padding="24dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Film"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:textAlignment="center"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="JUDUL FILM" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etEditFilmTitle" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Masukkan judul film..." android:paddingHorizontal="12dp" android:layout_marginBottom="16dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginBottom="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TAHUN" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                <EditText android:id="@+id/etEditFilmYear" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="2024" android:paddingHorizontal="12dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5" android:orientation="vertical" android:layout_marginStart="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SUTRADARA" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+                <EditText android:id="@+id/etEditFilmDirector" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Nama director..." android:paddingHorizontal="12dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GENRE (BISA PILIH LEBIH DARI 1)" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <com.google.android.material.chip.ChipGroup android:id="@+id/cgEditFilmGenre" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Action" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Adventure" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Animation" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Comedy" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Drama" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fantasy" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Horror" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Romance" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sci-Fi" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+            <com.google.android.material.chip.Chip android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thriller" style="@style/Widget.MaterialComponents.Chip.Filter" app:chipBackgroundColor="#253347" android:textColor="#FFFFFF"/>
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LINK POSTER FILM (TEGAK)" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etEditPosterUrl" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Paste link gambar poster di sini..." android:paddingHorizontal="12dp" android:layout_marginBottom="16dp" android:singleLine="true"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LINK BACKDROP FILM (LEBAR)" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etEditBackdropUrl" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Paste link gambar backdrop di sini..." android:paddingHorizontal="12dp" android:layout_marginBottom="16dp" android:singleLine="true"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SINOPSIS SINGKAT" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etEditFilmDesc" android:layout_width="match_parent" android:layout_height="100dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Ceritakan sedikit tentang film ini..." android:padding="12dp" android:gravity="top|start" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PEMERAN UTAMA" android:textColor="#8AA3C0" android:textSize="12sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etEditFilmActors" android:layout_width="match_parent" android:layout_height="48dp" android:background="#253347" android:textColor="#FFFFFF" android:textColorHint="#4A6580" android:hint="Nama aktor/aktris..." android:paddingHorizontal="12dp" android:layout_marginBottom="32dp"/>
+
+        <Button android:id="@+id/btnSaveEditFilm" android:layout_width="match_parent" android:layout_height="52dp" android:text="Simpan Perubahan" android:backgroundTint="#C9B88A" android:textColor="#1A2332" android:textStyle="bold" app:cornerRadius="26dp"/>
+    </LinearLayout>
+</ScrollView>

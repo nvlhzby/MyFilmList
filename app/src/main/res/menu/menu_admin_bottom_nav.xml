@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Menu Kiri: Manajemen User -->
+    <item
+        android:id="@+id/nav_admin_users"
+        android:icon="@drawable/ic_profile"
+        android:title="Users" />
+
+    <!-- Menu Tengah: Daftar Film -->
+    <item
+        android:id="@+id/nav_admin_films"
+        android:icon="@drawable/ic_films"
+        android:title="Films" />
+
+    <!-- Menu Kanan: Tambah Film (Add by Myself) -->
+    <item
+        android:id="@+id/nav_admin_add"
+        android:icon="@drawable/ic_watchlist"
+        android:title="Add Film" />
+</menu>

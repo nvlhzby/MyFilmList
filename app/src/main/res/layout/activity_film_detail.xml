@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111820"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:background="#111820">
+
+            <ImageView
+                android:id="@+id/ivBackdrop"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:alpha="0.85"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_gradient_backdrop" />
+
+            <TextView
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginTop="36dp"
+                android:background="@android:color/transparent"
+                android:padding="12dp"
+                android:text="← KEMBALI"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/btnMoreOptions"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_more_vert"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="36dp"
+                android:layout_marginRight="16dp"
+                android:padding="8dp"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="24dp"
+            android:layout_marginTop="-30dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="16dp">
+
+                <TextView
+                    android:id="@+id/tvDetailTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDetailYearDirector"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#8AA3C0"
+                    android:textSize="13sp"
+                    android:layout_marginTop="4dp"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="8dp">
+
+                    <TextView
+                        android:id="@+id/tvMyRatingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textColor="#00E676"
+                        android:textSize="14sp"
+                        android:textStyle="bold"/>
+
+                    <ImageView
+                        android:id="@+id/ivDetailLikeHeart"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:src="@drawable/ic_love"
+                        android:layout_marginStart="8dp"
+                        app:tint="#FF5252"
+                        android:visibility="gone"/>
+                </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SYNOPSIS"
+                    android:textColor="#8AA3C0"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvDetailDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="#DCE8F5"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="100dp"
+                android:layout_height="150dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="6dp"
+                app:cardBackgroundColor="#253347">
+
+                <ImageView
+                    android:id="@+id/ivDetailPoster"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="40dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CAST"
+                android:textColor="#8AA3C0"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailActors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#DCE8F5"
+                android:textSize="13sp"
+                android:layout_marginBottom="16dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GENRES"
+                android:textColor="#8AA3C0"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="6dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailGenre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#00E676"
+                android:textSize="14sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#1C2B3C"
+                android:layout_marginVertical="24dp" />
+
+            <LinearLayout
+                android:id="@+id/llSocialWatched"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="People that also have watched this film:"
+                    android:textColor="#8AA3C0"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="32dp">
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatched1" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatched1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatched2" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="20dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatched2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatched3" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="40dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatched3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatchedMore" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#1C2B3C" app:cardElevation="0dp" android:layout_marginStart="60dp" android:visibility="gone">
+                        <TextView android:id="@+id/tvWatchedMoreCount" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#DCE8F5" android:textSize="10sp" android:textStyle="bold" android:text="+99"/>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llSocialLiked"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="People that also liked this film:"
+                    android:textColor="#8AA3C0"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="32dp">
+                    <androidx.cardview.widget.CardView android:id="@+id/cvLiked1" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivLiked1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvLiked2" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="20dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivLiked2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvLiked3" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="40dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivLiked3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvLikedMore" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#1C2B3C" app:cardElevation="0dp" android:layout_marginStart="60dp" android:visibility="gone">
+                        <TextView android:id="@+id/tvLikedMoreCount" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#DCE8F5" android:textSize="10sp" android:textStyle="bold" android:text="+99"/>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/llSocialWatchlist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="People that also have this on their watchlist:"
+                    android:textColor="#8AA3C0"
+                    android:textSize="12sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="32dp">
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatchlist1" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatchlist1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatchlist2" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="20dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatchlist2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatchlist3" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#253347" app:cardElevation="0dp" android:layout_marginStart="40dp" android:visibility="gone">
+                        <ImageView android:id="@+id/ivWatchlist3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+                    <androidx.cardview.widget.CardView android:id="@+id/cvWatchlistMore" android:layout_width="32dp" android:layout_height="32dp" app:cardCornerRadius="16dp" app:cardBackgroundColor="#1C2B3C" app:cardElevation="0dp" android:layout_marginStart="60dp" android:visibility="gone">
+                        <TextView android:id="@+id/tvWatchlistMoreCount" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#DCE8F5" android:textSize="10sp" android:textStyle="bold" android:text="+99"/>
+                    </androidx.cardview.widget.CardView>
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

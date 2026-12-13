@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A2332">
+
+    <!-- HEADER LOGO (Sama persis seperti di fragment user, tapi kita tambah tombol Logout) -->
+    <RelativeLayout
+        android:id="@+id/adminHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1C2B3C"
+        android:elevation="4dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="16dp"
+        android:paddingHorizontal="24dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="65dp"
+                android:src="@drawable/logo_myfilmlist"
+                app:tint="#C9B88A" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="cursive"
+                android:text="MyFilmList"
+                android:textColor="#C9B88A"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Tombol Logout di Kanan Atas -->
+        <ImageView
+            android:id="@+id/btnAdminLogout"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_logout"
+            app:tint="#FF5252"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+    </RelativeLayout>
+
+    <!-- WADAH KONTEN FRAGMENT -->
+    <FrameLayout
+        android:id="@+id/adminFragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/adminHeader"
+        android:layout_above="@id/adminBottomNav" />
+
+    <!-- BOTTOM NAV (Sama persis seperti di activity_main milik user) -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/adminBottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:layout_alignParentBottom="true"
+        android:background="#1C2B3C"
+        app:itemActiveIndicatorStyle="@style/KapsulNavigasi"
+        app:itemIconSize="38dp"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemRippleColor="@null"
+        app:labelVisibilityMode="unlabeled"
+        app:menu="@menu/menu_admin_bottom_nav" />
+
+</RelativeLayout>

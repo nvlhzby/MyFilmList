@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A2332"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="12dp"
+            android:src="@drawable/logo_myfilmlist"
+            app:tint="#C9B88A" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MyFilmList"
+            android:textColor="#C9B88A"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="16dp"
+        android:background="#253347"
+        android:hint="Masukkan Email"
+        android:inputType="textEmailAddress"
+        android:padding="12dp"
+        android:textColor="#DCE8F5"
+        android:textColorHint="#4A6580" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="24dp"
+        android:background="#253347"
+        android:hint="Masukkan Password"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="#DCE8F5"
+        android:textColorHint="#4A6580" />
+
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#C9B88A"
+        android:text="Masuk"
+        android:textColor="#1A2332"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnAdminLogin"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="#253347"
+        android:text="Login sebagai Admin"
+        android:textColor="#C9B88A"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvGoToRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Belum punya akun? Daftar di sini"
+        android:textColor="#6E8AAA"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

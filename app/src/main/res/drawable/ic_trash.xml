@@ -1,0 +1,45 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+  <path
+      android:pathData="M192.94,30.62L62.77,30.62c-15.12,0 -27.38,12.26 -27.38,27.38l0,8.61l184.92,0L220.32,58C220.32,42.88 208.06,30.62 192.94,30.62z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#000000"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M163.34,42.06L92.37,42.06c-3.1,0 -5.62,-2.52 -5.62,-5.62C86.75,17.12 102.47,1.41 121.79,1.41l12.13,0c19.32,0 35.04,15.72 35.04,35.04C168.96,39.55 166.44,42.06 163.34,42.06zM98.66,30.82L157.05,30.82C154.52,20.41 145.11,12.65 133.92,12.65l-12.13,0C110.6,12.65 101.2,20.41 98.66,30.82z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#000000"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+  <path
+      android:pathData="M46.8,78.25l9.99,170.58C56.97,251.9 59.51,254.31 62.6,254.31l130.52,0c3.08,0 5.63,-2.4 5.81,-5.48l9.99,-170.58L46.8,78.25z"
+      android:strokeLineJoin="miter"
+      android:strokeWidth="2.81"
+      android:fillColor="#000000"
+      android:fillType="nonZero"
+      android:strokeColor="#00000000"
+      android:strokeLineCap="butt"/>
+</vector>

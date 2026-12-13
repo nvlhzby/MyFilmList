@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1C2B3C"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="#4A6580"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/bsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/bsYear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#8AA3C0"
+        android:textSize="14sp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="24dp" />
+
+    <LinearLayout
+        android:id="@+id/llUserMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout android:id="@+id/btnBsWatch" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:id="@+id/ivBsWatch" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_watched" app:tint="#8AA3C0" />
+                <TextView android:id="@+id/tvBsWatch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Watch" android:textColor="#8AA3C0" android:textSize="12sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/btnBsLike" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:id="@+id/ivBsLike" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_love" app:tint="#8AA3C0" />
+                <TextView android:id="@+id/tvBsLike" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Like" android:textColor="#8AA3C0" android:textSize="12sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/btnBsWatchlist" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <ImageView android:id="@+id/ivBsWatchlist" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_watchlist" app:tint="#8AA3C0" />
+                <TextView android:id="@+id/tvBsWatchlist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Watchlist" android:textColor="#8AA3C0" android:textSize="12sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+            <RatingBar android:id="@+id/bsRatingBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:stepSize="0.5" android:progressTint="#00E676" android:secondaryProgressTint="#00E676"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rate" android:textColor="#8AA3C0" android:textSize="12sp" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#2A3A50" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/btnBsLogDiary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingVertical="12dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_plus" app:tint="#8AA3C0"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Log to diary" android:textColor="#8AA3C0" android:textSize="16sp" android:layout_marginStart="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llAdminMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#2A3A50" android:layout_marginVertical="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/btnMenuEditFilm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingVertical="12dp"
+            android:gravity="center_vertical"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_edit" app:tint="#8AA3C0" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="Edit film" android:textColor="#8AA3C0" android:textSize="16sp" />
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#2A3A50" android:layout_marginVertical="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/btnBsDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingVertical="12dp"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_trash" app:tint="#FF5252"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Delete film" android:textColor="#FF5252" android:textSize="16sp" android:layout_marginStart="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

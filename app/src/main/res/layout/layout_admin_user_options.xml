@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1C2B3C"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="#4A6580"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:id="@+id/btnAdminEditUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingVertical="12dp"
+        android:gravity="center_vertical"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_edit" app:tint="#8AA3C0"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reset Password" android:textColor="#8AA3C0" android:textSize="16sp" android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#2A3A50" android:layout_marginVertical="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/btnAdminDeleteUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingVertical="12dp"
+        android:gravity="center_vertical"
+        android:background="?attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_trash" app:tint="#FF5252"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hapus Akun" android:textColor="#FF5252" android:textSize="16sp" android:layout_marginStart="16dp"/>
+    </LinearLayout>
+</LinearLayout>
