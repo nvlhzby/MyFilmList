@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="app/src/main/res/drawable/logo_myfilmlist.png" alt="MyFilmList Logo" width="120" />
+  <img src="assets/logo_readme.png" alt="MyFilmList Logo" width="130" />
 </p>
 
 <h1 align="center">MyFilmList</h1>
 
 <p align="center">
-  Aplikasi Android katalog dan pelacak film pribadi berbasis <b>Kotlin</b> dan <b>Firebase</b>.
-  Catat film yang sudah ditonton, beri rating, kelola watchlist, simpan diary tontonan, dan lihat aktivitas pengguna lain.
+  A personal film catalog and tracking Android app built with <b>Kotlin</b> and <b>Firebase</b>.
+  Log films you have watched, rate them, manage your watchlist, keep a viewing diary, and explore other users' activity.
 </p>
 
 <p align="center">
@@ -18,81 +18,81 @@
 
 ---
 
-## Fitur Utama
+## Features
 
-### Mode Pengguna (User)
-- **Autentikasi Akun**: Registrasi dan login menggunakan Firebase Authentication dengan penyimpanan sesi lokal.
-- **Jelajah & Filter Film**: Tampilan katalog film 3 kolom, pencarian judul secara real-time, filter berdasarkan **tahun rilis**, **genre**, serta opsi menyembunyikan film yang sudah ditonton.
-- **Tambah Film Mandiri**: Pengguna dapat menambahkan entri film baru (judul, tahun, sutradara, aktor, genre, sinopsis, URL poster & backdrop).
-- **Detail Film & Interaksi Personal**:
-  - Tandai sebagai **Watched**, **Like**, atau masukkan ke **Watchlist**.
-  - Berikan **Rating** (0.5 hingga 5.0 bintang).
-  - Catat tanggal tontonan ke **Diary** (*Log to Diary*).
-- **Social Proof & Profil Pengguna Lain**: Lihat daftar pengguna yang sudah menonton, menyukai, atau menyimpan film ke watchlist, lalu kunjungi profil mereka.
-- **Profil & Statistik**:
-  - Edit profil (foto avatar via URL, username, lokasi, Instagram, bio, dan 4 film favorit).
-  - Grafik distribusi rating interaktif (*touch scrubbing* untuk melihat jumlah film per nilai bintang).
-  - Daftar **My Films**, **Watchlist**, dan **Diary** yang dikelompokkan per bulan & tahun.
+### User Mode
+- **Account Authentication**: Sign up and log in with Firebase Authentication and local session persistence.
+- **Browse & Filter Films**: 3-column poster grid, real-time title search, filters by **release year** and **genre**, plus an option to hide watched films.
+- **Add Films**: Users can add new film entries (title, year, director, actors, genre, synopsis, poster & backdrop URLs).
+- **Film Details & Personal Interactions**:
+  - Mark films as **Watched**, **Liked**, or add them to your **Watchlist**.
+  - Submit half-star **Ratings** (0.5 to 5.0 stars).
+  - Record viewing dates with **Log to Diary**.
+- **Social Proof & User Profiles**: See who else has watched, liked, or watchlisted a film, and visit their profiles.
+- **Profile & Statistics**:
+  - Edit profile details (avatar via URL, username, location, Instagram, bio, and top 4 favorite films).
+  - Interactive rating distribution chart (*touch scrubbing* to inspect film counts per star rating).
+  - Dedicated **My Films**, **Watchlist**, and monthly-grouped **Diary** views.
 
-### Mode Admin
-- **Dashboard Admin Terpisah**: Navigasi khusus untuk manajemen film, penambahan film, dan manajemen pengguna.
-- **Kelola Katalog Film**: Tambah, edit detail film, dan hapus film (otomatis membersihkan interaksi terkait).
-- **Manajemen Pengguna**: Pantau profil & aktivitas pengguna, kirim tautan **Reset Password** via Firebase Auth, dan nonaktifkan (*ban*) akun pengguna.
+### Admin Mode
+- **Dedicated Admin Dashboard**: Separate bottom navigation for managing films, adding new films, and managing users.
+- **Catalog Management**: Add, edit film metadata, and delete films (automatically cleans up related user interactions).
+- **User Management**: Inspect user profiles and activity, send **Password Reset** emails via Firebase Auth, and ban user accounts.
 
 ---
 
-## Teknologi yang Digunakan
+## Tech Stack
 
-- **Bahasa**: Kotlin (Java 11)
-- **UI & Navigasi**: XML Layouts, Material Components, ConstraintLayout, ViewPager2, RecyclerView, SwipeRefreshLayout
+- **Language**: Kotlin (Java 11)
+- **UI & Navigation**: XML Layouts, Material Components, ConstraintLayout, ViewPager2, RecyclerView, SwipeRefreshLayout
 - **Backend & Database**: Firebase Authentication & Cloud Firestore
 - **Image Loading**: Glide (`4.16.0`)
 - **Build System**: Gradle Kotlin DSL (Min SDK 24, Target & Compile SDK 36)
 
 ---
 
-## Cara Mengunduh & Menjalankan
+## Download & Setup
 
-### 1. Unduh Aplikasi (APK)
-Jika tersedia, unduh file `.apk` terbaru langsung melalui halaman **[Releases](https://github.com/nvlhzby/MyFilmList/releases)** pada repository ini, lalu instal di perangkat Android Anda (minimal Android 7.0 / API 24).
+### 1. Download the App (APK)
+When available, download the latest `.apk` directly from the **[Releases](https://github.com/nvlhzby/MyFilmList/releases)** page and install it on your Android device (Android 7.0 / API 24 or higher).
 
-### 2. Menjalankan dari Source Code (Android Studio)
-1. Clone repository ini:
+### 2. Build from Source (Android Studio)
+1. Clone this repository:
    ```bash
    git clone https://github.com/nvlhzby/MyFilmList.git
    ```
-2. Buka folder proyek di **Android Studio**.
-3. Buat proyek di [Firebase Console](https://console.firebase.google.com/), aktifkan **Firebase Authentication (Email/Password)** dan **Cloud Firestore**, lalu daftarkan aplikasi Android dengan package name `com.example.myfilmlist`.
-4. Unduh file `google-services.json` dari Firebase Console dan letakkan di dalam folder:
+2. Open the project in **Android Studio**.
+3. Create a project in the [Firebase Console](https://console.firebase.google.com/), enable **Firebase Authentication (Email/Password)** and **Cloud Firestore**, and register an Android app with package name `com.example.myfilmlist`.
+4. Download `google-services.json` from the Firebase Console and place it at:
    ```text
    app/google-services.json
    ```
-5. Lakukan **Gradle Sync**, lalu klik **Run** untuk menjalankan aplikasi di emulator atau perangkat Android.
+5. Run **Gradle Sync**, then click **Run** to launch the app on an emulator or physical Android device.
 
 ---
 
-## Struktur Proyek
+## Project Structure
 
 ```text
 app/src/main/java/com/example/myfilmlist/
-├── LoginActivity.kt               # Halaman login User & Admin
-├── RegisterActivity.kt            # Halaman pendaftaran akun baru
-├── MainActivity.kt                # Navigasi utama User (Films, Watchlist, Profile)
-├── FilmsFragment.kt               # Katalog film, pencarian, filter, & form tambah film
-├── FilmDetailActivity.kt          # Detail film, rating, watchlist, diary, & social proof
-├── WatchlistFragment.kt           # Daftar My Films & Watchlist
-├── ProfileFragment.kt             # Profil user, 4 film favorit, grafik rating, & diary
-├── OtherUserProfileActivity.kt    # Tampilan profil pengguna lain & opsi Admin
-├── UserFilmsActivity.kt           # Daftar film/watchlist milik user tertentu
-├── AdminMainActivity.kt           # Navigasi utama Dashboard Admin
-├── AdminFilmsFragment.kt          # Katalog film khusus Admin
-├── AdminAddFilmFragment.kt        # Form tambah film khusus Admin
-├── AdminUserManagementFragment.kt # Daftar & manajemen pengguna untuk Admin
-└── Film.kt                        # Model data Film
+├── LoginActivity.kt               # User & Admin login screen
+├── RegisterActivity.kt            # New account registration
+├── MainActivity.kt                # Main user navigation (Films, Watchlist, Profile)
+├── FilmsFragment.kt               # Film catalog, search, filters, & add-film form
+├── FilmDetailActivity.kt          # Film details, ratings, watchlist, diary, & social proof
+├── WatchlistFragment.kt           # My Films & Watchlist tabs
+├── ProfileFragment.kt             # User profile, top 4 favorites, rating chart, & diary
+├── OtherUserProfileActivity.kt    # Other users' profiles & Admin moderation options
+├── UserFilmsActivity.kt           # Watched films / watchlist grid for a specific user
+├── AdminMainActivity.kt           # Main Admin dashboard navigation
+├── AdminFilmsFragment.kt          # Admin film catalog
+├── AdminAddFilmFragment.kt        # Admin add-film form
+├── AdminUserManagementFragment.kt # Admin user list & management
+└── Film.kt                        # Film data model
 ```
 
 ---
 
 <p align="center">
-  Dibuat oleh <a href="https://github.com/nvlhzby">Hazby Nouval</a>
+  Created by <a href="https://github.com/nvlhzby">Hazby Nouval</a>
 </p>
